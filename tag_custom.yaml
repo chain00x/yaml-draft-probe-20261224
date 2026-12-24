@@ -1,0 +1,3 @@
+services: !custom_tag
+  probe:
+    image: alpine:3.20

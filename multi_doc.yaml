@@ -1,0 +1,7 @@
+services:
+  probe:
+    image: alpine:3.20
+---
+services:
+  probe2:
+    image: alpine:3.20

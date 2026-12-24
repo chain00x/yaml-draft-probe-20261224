@@ -1,0 +1,7 @@
+defaults: &default
+  image: alpine:3.20
+  restart: "no"
+services:
+  probe:
+    <<: *default
+    command: ["true"]
