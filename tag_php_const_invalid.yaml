@@ -1,0 +1,1 @@
+services: !php/const DEFINITELY_NOT_A_PHP_CONSTANT_ABC123
